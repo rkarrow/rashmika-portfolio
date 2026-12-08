@@ -95,9 +95,9 @@
     "client": "Astra Funtown Fiesta",
     "year": "2026",
     "software": ["After Effects", "Premiere Pro", "Motion Graphics"],
-    "thumbnail": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=1200&auto=format&fit=crop",
+    "thumbnail": "/images/astra-funtown-cover.jpg",
     "externalUrl": "https://drive.google.com/file/d/1qp53Zn6pPojcQUHx0_0gDgl5GtXMSdJM/view?usp=sharing",
-    "gallery": ["https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=1200&auto=format&fit=crop"],
+    "gallery": ["/images/astra-funtown-cover.jpg"],
     "featured": true,
     "order": 6
   }
