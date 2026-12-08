@@ -114,13 +114,10 @@ export const initialProjects: ProjectItem[] = [
     client: 'Astra',
     year: '2026',
     software: ['After Effects', 'Premiere Pro', 'Motion Graphics'],
-    thumbnail:
-      'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?q=80&w=1200&auto=format&fit=crop',
+    thumbnail: '/images/astra-amma-cover.jpg',
     externalUrl:
       'https://drive.google.com/file/d/1OkYzByh-zN0nY2KP0LMGqWw9pTD5EP6E/view?usp=sharing',
-    gallery: [
-      'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?q=80&w=1200&auto=format&fit=crop',
-    ],
+    gallery: ['/images/astra-amma-cover.jpg'],
     featured: true,
     order: 5,
   },
