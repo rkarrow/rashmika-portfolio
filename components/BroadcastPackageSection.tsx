@@ -60,8 +60,7 @@ const broadcastModules: BroadcastModule[] = [
       'Custom-designed television motion graphic package component completing the unified visual identity for on-air broadcast.',
     driveUrl:
       'https://drive.google.com/file/d/1nwYqlkJYXFWMkRfHFTnA3p4IN1uOBTNG/view?usp=sharing',
-    thumbnail:
-      'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1200&auto=format&fit=crop',
+    thumbnail: '/images/broadcast-element-cover.jpg',
     tools: ['After Effects', 'Motion Design'],
   },
 ];
