@@ -207,4 +207,23 @@ export const initialProjects: ProjectItem[] = [
     featured: true,
     order: 10,
   },
+  {
+    id: 'punchi-5-miliyanapathi-trailer-11',
+    title: 'Punchi Pahe Miliyanapathi — Trailer',
+    slug: 'punchi-pahe-miliyanapathi-trailer',
+    category: 'motion',
+    categoryLabel: 'Motion Graphics',
+    subCategory: 'Trailers',
+    description:
+      'High-energy television show trailer for Punchi Pahe Miliyanapathi featuring bold 3D metallic Sinhala title animation, broadcast lighting, and dynamic pacing.',
+    client: 'Punchi Pahe Miliyanapathi',
+    year: '2026',
+    software: ['After Effects', 'Premiere Pro', 'Motion Graphics'],
+    thumbnail: '/images/punchi-5-miliyanapathi-cover.jpg',
+    externalUrl:
+      'https://drive.google.com/file/d/1-CbT7-VAPpuvoPCSzdUklnr9V-5boxlo/view?usp=sharing',
+    gallery: ['/images/punchi-5-miliyanapathi-cover.jpg'],
+    featured: true,
+    order: 11,
+  },
 ];
