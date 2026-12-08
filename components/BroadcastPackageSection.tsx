@@ -48,8 +48,7 @@ const broadcastModules: BroadcastModule[] = [
       'High-energy pre-show countdown sequence synchronized with rhythmic motion beats, numeric animation, and broadcast-safe framing.',
     driveUrl:
       'https://drive.google.com/file/d/112Z8t11-_Xm_uYxqgYOtoq3xLXHJVvYX/view?usp=sharing',
-    thumbnail:
-      'https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?q=80&w=1200&auto=format&fit=crop',
+    thumbnail: '/images/broadcast-countdown-cover.jpg',
     tools: ['After Effects', 'Premiere Pro'],
   },
   {
