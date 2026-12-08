@@ -19,6 +19,7 @@ export default function Navbar() {
   const navLinks = [
     { label: 'Showreel', href: '#motion-reel' },
     { label: 'Works', href: '#works' },
+    { label: 'Trailers', href: '#trailers' },
     { label: '3D & Edit', href: '#3d-studio' },
     { label: 'Skills', href: '#skills' },
     { label: 'Experience', href: '#experience' },
