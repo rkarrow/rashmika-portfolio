@@ -36,8 +36,7 @@ const broadcastModules: BroadcastModule[] = [
       'Clean, high-readability on-air lower third graphics system built with smooth keyframe easing for presenter names and segment titles.',
     driveUrl:
       'https://drive.google.com/file/d/1UVJDuvFUGMNxdNMLe7FAYe-yi6PoRZTh/view?usp=sharing',
-    thumbnail:
-      'https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=1200&auto=format&fit=crop',
+    thumbnail: '/images/broadcast-lower-third-cover.jpg',
     tools: ['After Effects', 'Typography'],
   },
   {
