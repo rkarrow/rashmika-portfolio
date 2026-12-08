@@ -51,13 +51,10 @@ export const initialProjects: ProjectItem[] = [
     client: 'Street Food Fiesta',
     year: '2026',
     software: ['After Effects', 'Premiere Pro', 'Motion Graphics'],
-    thumbnail:
-      'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=1200&auto=format&fit=crop',
+    thumbnail: '/images/street-food-cover.jpg',
     externalUrl:
       'https://drive.google.com/file/d/1_9rYj_PgwfRhQfNcm7_YlZVYX1jk4raZ/view?usp=sharing',
-    gallery: [
-      'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=1200&auto=format&fit=crop',
-    ],
+    gallery: ['/images/street-food-cover.jpg'],
     featured: true,
     order: 2,
   },
