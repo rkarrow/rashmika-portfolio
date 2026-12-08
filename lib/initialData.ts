@@ -70,13 +70,10 @@ export const initialProjects: ProjectItem[] = [
     client: 'Kids Promotion',
     year: '2026',
     software: ['After Effects', 'Illustrator', 'Premiere Pro'],
-    thumbnail:
-      'https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?q=80&w=1200&auto=format&fit=crop',
+    thumbnail: '/images/kids-promotion-cover.jpg',
     externalUrl:
       'https://drive.google.com/file/d/1FRRLHZOLEGynZvobW4hudXr8BC-c3SjX/view?usp=sharing',
-    gallery: [
-      'https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?q=80&w=1200&auto=format&fit=crop',
-    ],
+    gallery: ['/images/kids-promotion-cover.jpg'],
     featured: true,
     order: 3,
   },
