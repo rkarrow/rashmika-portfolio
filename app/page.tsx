@@ -2,7 +2,6 @@ import Navbar from '@/components/Navbar';
 import Hero from '@/components/Hero';
 import MotionGraphicSpotlight from '@/components/MotionGraphicSpotlight';
 import PortfolioSection from '@/components/PortfolioSection';
-import TrailersSection from '@/components/TrailersSection';
 import ThreeStudioSection from '@/components/ThreeStudioSection';
 import SkillsSection from '@/components/SkillsSection';
 import ExperienceSection from '@/components/ExperienceSection';
@@ -16,7 +15,6 @@ export default function Home() {
       <Hero />
       <MotionGraphicSpotlight />
       <PortfolioSection />
-      <TrailersSection />
       <ThreeStudioSection />
       <SkillsSection />
       <ExperienceSection />

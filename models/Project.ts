@@ -5,12 +5,14 @@ export interface IProject extends Document {
   slug: string;
   category: 'motion' | 'video' | '3d' | 'graphic';
   categoryLabel: string;
+  subCategory?: string;
   description: string;
   client?: string;
   year: string;
   software: string[];
   thumbnail: string;
   videoUrl?: string;
+  externalUrl?: string;
   modelUrl?: string;
   modelType?: 'glb' | 'cyber-orb' | 'crystal' | 'scifi-ring' | 'torus';
   gallery: string[];
@@ -30,12 +32,14 @@ const ProjectSchema = new Schema<IProject>(
       enum: ['motion', 'video', '3d', 'graphic'],
     },
     categoryLabel: { type: String, required: true },
+    subCategory: { type: String },
     description: { type: String, required: true },
     client: { type: String },
     year: { type: String, default: '2024' },
     software: [{ type: String }],
     thumbnail: { type: String, required: true },
     videoUrl: { type: String },
+    externalUrl: { type: String },
     modelUrl: { type: String },
     modelType: { type: String, default: 'cyber-orb' },
     gallery: [{ type: String }],

@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import { ProjectItem, initialProjects } from '@/lib/initialData';
 import ProjectModal from './ProjectModal';
-import { Box, Play, Eye, Sparkles, Filter, Layers } from 'lucide-react';
+import { Box, Play, Eye, Sparkles, Layers, ExternalLink } from 'lucide-react';
 
 export default function PortfolioSection() {
   const [projects, setProjects] = useState<ProjectItem[]>(initialProjects);
@@ -33,6 +33,7 @@ export default function PortfolioSection() {
     { id: 'all', label: 'All Works' },
     { id: 'motion', label: 'Motion Graphics' },
     { id: 'graphic', label: 'Graphic Design' },
+    { id: 'trailers', label: 'Trailers' },
     { id: '3d', label: '3D Works' },
     { id: 'video', label: 'Video Editing' },
   ];
@@ -53,6 +54,8 @@ export default function PortfolioSection() {
 
   const filteredProjects = activeCategory === 'all'
     ? sortedProjects
+    : activeCategory === 'trailers'
+    ? sortedProjects.filter((p) => p.subCategory?.toLowerCase() === 'trailers')
     : sortedProjects.filter((p) => p.category === activeCategory);
 
   return (
@@ -103,12 +106,22 @@ export default function PortfolioSection() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
         {filteredProjects.map((project) => {
           const is3D = project.category === '3d';
-          const isVideo = project.category === 'video' || (project.category === 'motion' && project.videoUrl);
+          const isVideo =
+            project.category === 'video' ||
+            (project.category === 'motion' && (project.videoUrl || project.externalUrl));
+
+          const handleCardClick = () => {
+            if (project.externalUrl) {
+              window.open(project.externalUrl, '_blank', 'noopener,noreferrer');
+            } else {
+              setSelectedProject(project);
+            }
+          };
 
           return (
             <div
               key={project.id}
-              onClick={() => setSelectedProject(project)}
+              onClick={handleCardClick}
               className="group cursor-pointer rounded-2xl overflow-hidden bg-surface border border-white/10 hover:border-cyan-500/50 transition-all duration-300 hover:-translate-y-1.5 hover:shadow-2xl hover:shadow-cyan-500/10 flex flex-col"
             >
               {/* Thumbnail Container */}
@@ -125,7 +138,7 @@ export default function PortfolioSection() {
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent opacity-60 group-hover:opacity-40 transition-opacity" />
 
                 {/* Category Badge */}
-                <div className="absolute top-3 left-3">
+                <div className="absolute top-3 left-3 flex items-center gap-1.5">
                   <span
                     className={`text-[11px] font-mono font-semibold px-2.5 py-1 rounded-full backdrop-blur-md border ${
                       is3D
@@ -139,7 +152,21 @@ export default function PortfolioSection() {
                   >
                     {project.categoryLabel}
                   </span>
+                  {project.subCategory && (
+                    <span className="text-[10px] font-mono font-semibold px-2 py-1 rounded-full backdrop-blur-md bg-amber-500/20 border border-amber-400/40 text-amber-200">
+                      {project.subCategory}
+                    </span>
+                  )}
                 </div>
+
+                {project.externalUrl && (
+                  <div className="absolute top-3 right-3">
+                    <span className="inline-flex items-center gap-1 text-[10px] font-mono px-2 py-1 rounded-full bg-slate-950/80 border border-white/15 text-slate-200">
+                      <ExternalLink className="w-3 h-3 text-cyan-400" />
+                      Drive
+                    </span>
+                  </div>
+                )}
 
                 {/* Interactive Action Icon Overlay */}
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
