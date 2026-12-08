@@ -226,4 +226,23 @@ export const initialProjects: ProjectItem[] = [
     featured: true,
     order: 11,
   },
+  {
+    id: 'childrens-day-2026-motion-12',
+    title: "World Children's Day 2026 — Broadcast Special",
+    slug: 'world-childrens-day-2026-broadcast',
+    category: 'motion',
+    categoryLabel: 'Motion Graphics',
+    subCategory: "Children's Day",
+    description:
+      "Colorful and joyful motion graphics package created for Swarnaavahini World Children's Day 2026 (Loka Lama Dina Samaruma), featuring animated 3D/2D illustrations, rainbow ribbons, and playful typography.",
+    client: 'Swarnaavahini Television',
+    year: '2026',
+    software: ['After Effects', 'Illustrator', 'Premiere Pro'],
+    thumbnail: '/images/childrens-day-2026-cover.jpg',
+    externalUrl:
+      'https://drive.google.com/file/d/1G6hBmA-Un0ZT9f6-wogm4ApBNlDBiuRT/view?usp=sharing',
+    gallery: ['/images/childrens-day-2026-cover.jpg'],
+    featured: true,
+    order: 12,
+  },
 ];
