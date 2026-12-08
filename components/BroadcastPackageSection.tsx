@@ -24,8 +24,7 @@ const broadcastModules: BroadcastModule[] = [
       'Primary television show opener and title reveal featuring dynamic 3D/2D camera motion, broadcast lighting, and brand typography.',
     driveUrl:
       'https://drive.google.com/file/d/1rPGmVFAQ3Ve2Lo7eg-UU1pmTTbWeBJLn/view?usp=sharing',
-    thumbnail:
-      'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?q=80&w=1200&auto=format&fit=crop',
+    thumbnail: '/images/broadcast-opener-cover.jpg',
     tools: ['After Effects', 'Broadcast Motion'],
   },
   {
