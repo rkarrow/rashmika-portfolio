@@ -17,7 +17,7 @@ export default function PortfolioSection() {
         setLoading(true);
         const res = await fetch('/api/projects');
         const data = await res.json();
-        if (data.success && data.data && data.data.length > 0) {
+        if (data.success && Array.isArray(data.data)) {
           setProjects(data.data);
         }
       } catch (e) {
@@ -91,7 +91,16 @@ export default function PortfolioSection() {
       </div>
 
       {/* Projects Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+      {filteredProjects.length === 0 ? (
+        <div className="p-12 rounded-2xl bg-surface/60 border border-white/10 text-center space-y-3">
+          <Layers className="w-10 h-10 text-cyan-400/70 mx-auto" />
+          <h3 className="text-lg font-bold text-white">No projects in this category yet</h3>
+          <p className="text-xs sm:text-sm text-slate-400 max-w-md mx-auto">
+            New Motion Graphics, Graphic Design, 3D &amp; Video Editing works will appear here as soon as they are added.
+          </p>
+        </div>
+      ) : (
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
         {filteredProjects.map((project) => {
           const is3D = project.category === '3d';
           const isVideo = project.category === 'video' || (project.category === 'motion' && project.videoUrl);
@@ -187,7 +196,8 @@ export default function PortfolioSection() {
             </div>
           );
         })}
-      </div>
+        </div>
+      )}
 
       {/* Modal Viewport for Selected Project */}
       {selectedProject && (

@@ -30,9 +30,7 @@ export default function MotionGraphicSpotlight() {
           const primary = data.data.filter(
             (p: ProjectItem) => p.category === 'motion' || p.category === 'graphic'
           );
-          if (primary.length > 0) {
-            setSpotlightItems(primary);
-          }
+          setSpotlightItems(primary);
         }
       } catch {
         // fallback already set
@@ -42,6 +40,10 @@ export default function MotionGraphicSpotlight() {
   }, []);
 
   const activeItem = spotlightItems[activeIndex] || spotlightItems[0];
+
+  if (!activeItem) {
+    return null;
+  }
 
   return (
     <section

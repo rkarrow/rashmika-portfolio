@@ -22,13 +22,11 @@ export async function GET(request: Request) {
       }
 
       const projects = await Project.find(query).sort({ order: 1, createdAt: -1 }).lean();
-      if (projects && projects.length > 0) {
-        const formatted = projects.map((p: any) => ({
-          ...p,
-          id: p._id.toString(),
-        }));
-        return NextResponse.json({ success: true, source: 'mongodb', data: formatted });
-      }
+      const formatted = (projects || []).map((p: any) => ({
+        ...p,
+        id: p._id.toString(),
+      }));
+      return NextResponse.json({ success: true, source: 'mongodb', data: formatted });
     }
 
     // Fallback to local storage
