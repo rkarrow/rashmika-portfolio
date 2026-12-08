@@ -32,13 +32,10 @@ export const initialProjects: ProjectItem[] = [
     client: 'Kids Movie Project',
     year: '2026',
     software: ['After Effects', 'Premiere Pro', 'Motion Graphics'],
-    thumbnail:
-      'https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1200&auto=format&fit=crop',
+    thumbnail: '/images/kids-movie-cover.jpg',
     externalUrl:
       'https://drive.google.com/file/d/1z-_7khXqELMNeV2R71OfFH6-crNJfvOQ/view?usp=sharing',
-    gallery: [
-      'https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1200&auto=format&fit=crop',
-    ],
+    gallery: ['/images/kids-movie-cover.jpg'],
     featured: true,
     order: 1,
   },
