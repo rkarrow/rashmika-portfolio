@@ -100,5 +100,22 @@
     "gallery": ["/images/astra-funtown-cover.jpg"],
     "featured": true,
     "order": 6
+  },
+  {
+    "id": "katinaalokaya-poya-7",
+    "title": "Katinaalokaya — Poya Broadcast Project",
+    "slug": "katinaalokaya-poya-broadcast-project",
+    "category": "motion",
+    "categoryLabel": "Motion Graphics",
+    "subCategory": "Poya Special",
+    "description": "Serene and atmospheric Poya television broadcast motion graphics project for Katinaalokaya, featuring traditional cultural aesthetics, golden lighting, and animated titles.",
+    "client": "Poya Broadcast Special",
+    "year": "2026",
+    "software": ["After Effects", "Premiere Pro", "Photoshop"],
+    "thumbnail": "https://images.unsplash.com/photo-1545156521-77bd85671d30?q=80&w=1200&auto=format&fit=crop",
+    "externalUrl": "https://drive.google.com/file/d/1Rtla1D2X3D_hCrzUCAMKUuWMCeZ_l1nc/view?usp=sharing",
+    "gallery": ["https://images.unsplash.com/photo-1545156521-77bd85671d30?q=80&w=1200&auto=format&fit=crop"],
+    "featured": true,
+    "order": 7
   }
 ]
