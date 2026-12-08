@@ -91,13 +91,13 @@ export default function AdminDashboardPage() {
     setEditingProject({
       title: '',
       slug: '',
-      category: '3d',
-      categoryLabel: '3D Works',
+      category: 'motion',
+      categoryLabel: 'Motion Graphics',
       description: '',
       client: '',
       year: new Date().getFullYear().toString(),
-      software: ['Maya', 'Unreal Engine'],
-      thumbnail: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1200&auto=format&fit=crop',
+      software: ['After Effects', 'Photoshop', 'Illustrator'],
+      thumbnail: 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=1200&auto=format&fit=crop',
       videoUrl: '',
       modelUrl: '',
       modelType: 'cyber-orb',
@@ -272,6 +272,12 @@ export default function AdminDashboardPage() {
               {projects.filter((p) => p.category === 'motion').length}
             </div>
           </div>
+          <div className="p-4 rounded-xl bg-surface border border-pink-500/20">
+            <div className="text-xs font-mono text-pink-400">Graphic Designs</div>
+            <div className="text-2xl font-black text-pink-300 mt-1">
+              {projects.filter((p) => p.category === 'graphic').length}
+            </div>
+          </div>
           <div className="p-4 rounded-xl bg-surface border border-purple-500/20">
             <div className="text-xs font-mono text-purple-400">3D Real-Time</div>
             <div className="text-2xl font-black text-purple-300 mt-1">
@@ -282,12 +288,6 @@ export default function AdminDashboardPage() {
             <div className="text-xs font-mono text-blue-400">Video Edits</div>
             <div className="text-2xl font-black text-blue-300 mt-1">
               {projects.filter((p) => p.category === 'video').length}
-            </div>
-          </div>
-          <div className="p-4 rounded-xl bg-surface border border-pink-500/20">
-            <div className="text-xs font-mono text-pink-400">Graphic Designs</div>
-            <div className="text-2xl font-black text-pink-300 mt-1">
-              {projects.filter((p) => p.category === 'graphic').length}
             </div>
           </div>
           <div className="p-4 rounded-xl bg-surface border border-emerald-500/20">
@@ -462,7 +462,7 @@ export default function AdminDashboardPage() {
                 <div>
                   <label className="block text-xs font-mono text-slate-300 mb-1">Category *</label>
                   <select
-                    value={editingProject.category || '3d'}
+                    value={editingProject.category || 'motion'}
                     onChange={(e) => {
                       const cat = e.target.value as any;
                       setEditingProject({
@@ -471,19 +471,19 @@ export default function AdminDashboardPage() {
                         categoryLabel:
                           cat === 'motion'
                             ? 'Motion Graphics'
-                            : cat === 'video'
-                            ? 'Video Editing'
+                            : cat === 'graphic'
+                            ? 'Graphic Design'
                             : cat === '3d'
                             ? '3D Works'
-                            : 'Graphic Design',
+                            : 'Video Editing',
                       });
                     }}
                     className="w-full px-3.5 py-2 rounded-xl bg-slate-950 border border-white/10 text-white text-sm focus:border-cyan-400"
                   >
                     <option value="motion">Motion Graphics</option>
+                    <option value="graphic">Graphic Design</option>
                     <option value="3d">3D Works</option>
                     <option value="video">Video Editing</option>
-                    <option value="graphic">Graphic Design</option>
                   </select>
                 </div>
               </div>

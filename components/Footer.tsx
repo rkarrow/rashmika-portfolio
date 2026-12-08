@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6 text-xs text-slate-500 font-mono">
         <div className="flex items-center gap-2">
           <span>© {new Date().getFullYear()} Rashmika Kavindu.</span>
-          <span>Crafted for Motion &amp; 3D Art.</span>
+          <span>Motion Graphics &amp; Graphic Design • 3D &amp; Editing.</span>
         </div>
 
         <div className="flex items-center gap-6">

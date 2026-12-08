@@ -32,14 +32,28 @@ export default function PortfolioSection() {
   const categories = [
     { id: 'all', label: 'All Works' },
     { id: 'motion', label: 'Motion Graphics' },
+    { id: 'graphic', label: 'Graphic Design' },
     { id: '3d', label: '3D Works' },
     { id: 'video', label: 'Video Editing' },
-    { id: 'graphic', label: 'Graphic Design' },
   ];
 
+  const categoryPriority: Record<string, number> = {
+    motion: 1,
+    graphic: 2,
+    '3d': 3,
+    video: 4,
+  };
+
+  const sortedProjects = [...projects].sort((a, b) => {
+    const pA = categoryPriority[a.category] || 99;
+    const pB = categoryPriority[b.category] || 99;
+    if (pA !== pB) return pA - pB;
+    return (a.order || 0) - (b.order || 0);
+  });
+
   const filteredProjects = activeCategory === 'all'
-    ? projects
-    : projects.filter((p) => p.category === activeCategory);
+    ? sortedProjects
+    : sortedProjects.filter((p) => p.category === activeCategory);
 
   return (
     <section id="works" className="py-24 relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -48,13 +62,13 @@ export default function PortfolioSection() {
         <div>
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-elevated border border-cyan-500/30 text-cyan-400 text-xs font-mono mb-3">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>Curated Showcase</span>
+            <span>Creative Archive</span>
           </div>
           <h2 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
-            Featured Projects &amp; Works
+            Motion, Design, 3D &amp; Edits
           </h2>
           <p className="text-slate-400 text-sm sm:text-base mt-2 max-w-xl">
-            Explore commercial broadcast packages, interactive 3D assets, cinematic promo edits, and brand visuals crafted with precision.
+            Leading with Motion Graphics &amp; Graphic Design brand visuals, followed by interactive 3D works and commercial video edits.
           </p>
         </div>
 

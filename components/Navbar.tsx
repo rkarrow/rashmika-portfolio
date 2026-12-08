@@ -17,9 +17,10 @@ export default function Navbar() {
   }, []);
 
   const navLinks = [
+    { label: 'Showreel', href: '#motion-reel' },
     { label: 'Works', href: '#works' },
-    { label: '3D Studio', href: '#3d-studio' },
-    { label: 'Skills & Tools', href: '#skills' },
+    { label: '3D & Edit', href: '#3d-studio' },
+    { label: 'Skills', href: '#skills' },
     { label: 'Experience', href: '#experience' },
     { label: 'Contact', href: '#contact' },
   ];
@@ -47,7 +48,7 @@ export default function Navbar() {
               RASHMIKA KAVINDU
             </span>
             <span className="text-[10px] font-mono text-cyan-400 uppercase tracking-widest">
-              Motion & 3D Artist
+              Motion &amp; Graphic Designer
             </span>
           </div>
         </Link>

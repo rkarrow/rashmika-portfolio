@@ -1,18 +1,30 @@
 'use client';
 
 import React from 'react';
-import { Film, Box, Palette, Cpu, CheckCircle2, Award, Globe2 } from 'lucide-react';
+import { Film, Box, Palette, Scissors, CheckCircle2, Award, Globe2 } from 'lucide-react';
 
 export default function SkillsSection() {
   const skillCategories = [
     {
-      title: 'Motion & Video Editing',
+      title: 'Motion Graphics & AI',
       icon: Film,
       accent: 'cyan',
       skills: [
-        { name: 'Adobe After Effects', level: 'Advanced / Broadcast' },
-        { name: 'Adobe Premiere Pro', level: 'Advanced Editing & Color' },
-        { name: 'CapCut Pro', level: 'Fast-Paced Social Edits' },
+        { name: 'Adobe After Effects', level: 'Broadcast Motion & Kinetic Type' },
+        { name: 'Google Flow (AI Video)', level: 'Generative Video Pipelines' },
+        { name: 'AI Image & Motion Gen', level: 'Diffusion & Visual Concepts' },
+      ],
+    },
+    {
+      title: 'Graphic Design & UI/UX',
+      icon: Palette,
+      accent: 'pink',
+      skills: [
+        { name: 'Adobe Photoshop', level: 'Key Visuals & Compositing' },
+        { name: 'Adobe Illustrator', level: 'Brand Identity & Vectors' },
+        { name: 'Adobe InDesign', level: 'Print & Publication Layout' },
+        { name: 'CorelDRAW', level: 'Vector & Signage Design' },
+        { name: 'Figma / Adobe XD / Canva', level: 'UI Design & Social Visuals' },
       ],
     },
     {
@@ -26,26 +38,13 @@ export default function SkillsSection() {
       ],
     },
     {
-      title: 'Graphic Design & UI/UX',
-      icon: Palette,
-      accent: 'pink',
+      title: 'Video Editing & Post',
+      icon: Scissors,
+      accent: 'blue',
       skills: [
-        { name: 'Adobe Photoshop', level: 'Matte Painting & Compositing' },
-        { name: 'Adobe Illustrator', level: 'Vector Graphics & Branding' },
-        { name: 'Adobe InDesign', level: 'Print & Publication Layout' },
-        { name: 'CorelDRAW', level: 'Vector & Signage Design' },
-        { name: 'Figma / Adobe XD', level: 'UI / UX Wireframing' },
-        { name: 'Canva', level: 'Rapid Marketing Assets' },
-      ],
-    },
-    {
-      title: 'AI Video & Next-Gen Tools',
-      icon: Cpu,
-      accent: 'amber',
-      skills: [
-        { name: 'Google Flow (AI Video)', level: 'Generative Video Pipelines' },
-        { name: 'AI Image & Texture Gen', level: 'Diffusion & Procedural Art' },
-        { name: 'Interactive Media', level: 'SLIIT Undergraduate Studies' },
+        { name: 'Adobe Premiere Pro', level: 'Commercial Editing & Color' },
+        { name: 'CapCut Pro', level: 'Fast-Paced Social & Reels' },
+        { name: 'Audio Sync & Grading', level: 'Broadcast Delivery Standards' },
       ],
     },
   ];

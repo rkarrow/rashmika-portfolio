@@ -39,15 +39,15 @@ export default function ThreeStudioSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-12 space-y-3">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs font-mono">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/30 text-purple-400 text-xs font-mono">
             <Orbit className="w-3.5 h-3.5 animate-spin" />
-            <span>Interactive 3D Engine</span>
+            <span>Secondary Discipline • 3D &amp; Editing</span>
           </div>
           <h2 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
-            Real-Time 3D Viewport Studio
+            Interactive 3D Viewport Studio
           </h2>
           <p className="text-slate-400 text-sm sm:text-base">
-            Inspect Rashmika&apos;s 3D assets in real-time. Rotate 360°, zoom in on hard-surface geometry, switch wireframe mesh mode, and experience Maya &amp; Unreal Engine assets directly inside your browser.
+            Beyond motion &amp; graphic design, explore Rashmika&apos;s real-time 3D models built with Maya &amp; Unreal Engine. Rotate 360°, inspect wireframes, and switch lighting directly in your browser.
           </p>
         </div>
 
