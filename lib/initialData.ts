@@ -95,13 +95,10 @@ export const initialProjects: ProjectItem[] = [
     client: 'Christmas Special (Upcoming)',
     year: '2026',
     software: ['After Effects', 'Premiere Pro', 'Photoshop'],
-    thumbnail:
-      'https://images.unsplash.com/photo-1512389142860-9c449e58a543?q=80&w=1200&auto=format&fit=crop',
+    thumbnail: '/images/christmas-cover.jpg',
     externalUrl:
       'https://drive.google.com/file/d/1bT17ez2bCTGXMQCz9gdljCfhpa2C6_eD/view?usp=sharing',
-    gallery: [
-      'https://images.unsplash.com/photo-1512389142860-9c449e58a543?q=80&w=1200&auto=format&fit=crop',
-    ],
+    gallery: ['/images/christmas-cover.jpg'],
     featured: true,
     order: 4,
   },
