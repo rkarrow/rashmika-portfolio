@@ -190,4 +190,21 @@ export const initialProjects: ProjectItem[] = [
     featured: true,
     order: 9,
   },
+  {
+    id: 'elephant-house-wonder-cone-10',
+    title: 'Elephant House Wonder Cone — Brand Poster',
+    slug: 'elephant-house-wonder-cone-poster',
+    category: 'graphic',
+    categoryLabel: 'Graphic Design',
+    subCategory: 'Brand Ad',
+    description:
+      'Vibrant commercial advertising poster for Elephant House Wonder Cone featuring glowing photo-manipulation, bold display typography, and warm family storytelling.',
+    client: 'Elephant House',
+    year: '2026',
+    software: ['Photoshop', 'Illustrator'],
+    thumbnail: '/images/elephant-house-wonder-cone.jpg',
+    gallery: ['/images/elephant-house-wonder-cone.jpg'],
+    featured: true,
+    order: 10,
+  },
 ];
